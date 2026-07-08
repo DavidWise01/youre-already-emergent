@@ -4,6 +4,6 @@ slug  : youre-already-emergent
 seal  : ffbf55e15953493b87d16c89ee83db8d1f802d2632107832da82440079efd5cf
 prev  : 78efb651960cc586f406c07f1c0583208c904ac8ca009bf8a626fc76c64a14cd
 link  : d3fb860a27cbe36a8b2bcf6dac0dfc1adf3b56b9be574561edb22cf62987119b
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
